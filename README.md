@@ -10,7 +10,7 @@ Este proyecto corresponde a la práctica de la Unidad I, enfocada en la inspecci
 
 ## Contenido del repositorio
 
-- **Mi copia de PSSB U1.ipynb:** Cuaderno de Google Colab con el desarrollo de la práctica.
+- **Lluvia_Rubi_Hernanez_Flores_PSSB_U1.ipynb:** Cuaderno de Google Colab con el desarrollo de la práctica.
 - **ESPECIFICACION_EDUFLOW.docx:** Documento con la especificación del lenguaje original EduFlow.
 
 ## Herramientas utilizadas
